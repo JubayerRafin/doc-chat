@@ -1,0 +1,11 @@
+.venv/
+venv/
+.env
+uploads/*
+!uploads/.gitkeep
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.vscode/
+.idea/
