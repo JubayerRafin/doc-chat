@@ -6,7 +6,7 @@
 
 <!-- TODO: add demo GIF here -->
 
-**🔗 [Try the live demo](https://YOUR-STREAMLIT-URL.streamlit.app)** · *(runs in demo mode over sample documents — see "Deployment" for why)*
+**🔗 [Try the live demo](https://doc-chat-2o9ghd3ukpb6sqjjshidx4.streamlit.app)** · *(runs in demo mode over sample documents — see "Deployment" for why)*
 
 ## What it does
 
