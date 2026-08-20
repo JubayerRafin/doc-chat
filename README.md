@@ -4,7 +4,8 @@
 
 > A retrieval-augmented generation (RAG) pipeline built **from scratch** — no RAG framework — to demonstrate the underlying architecture: chunking, embeddings, vector search, and grounded generation.
 
-<!-- TODO: add demo GIF here -->
+<img width="1526" height="986" alt="Screenshot 2026-08-21 015111" src="https://github.com/user-attachments/assets/cd0aa916-7d2c-49df-aba3-2c789f4c83d8" />
+
 
 **🔗 [Try the live demo](https://doc-chat-2o9ghd3ukpb6sqjjshidx4.streamlit.app)** · *(runs in demo mode over sample documents — see "Deployment" for why)*
 
