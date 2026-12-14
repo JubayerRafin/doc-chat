@@ -1,5 +1,9 @@
 # Doc-Chat 📄💬
 
+[![tests](https://github.com/JubayerRafin/doc-chat/actions/workflows/tests.yml/badge.svg)](https://github.com/JubayerRafin/doc-chat/actions/workflows/tests.yml)
+![Python 3.11](https://img.shields.io/badge/python-3.11-blue)
+![RAG from scratch](https://img.shields.io/badge/RAG-no%20framework-purple)
+
 **Chat with your documents — and get answers that cite their sources.** Upload PDFs, Word docs, or text files, ask questions in plain language, and get answers grounded in your documents with citations to the exact source passage. If the answer isn't in your documents, it says so instead of making something up.
 
 > A retrieval-augmented generation (RAG) pipeline built **from scratch** — no RAG framework — to demonstrate the underlying architecture: chunking, embeddings, vector search, and grounded generation.
@@ -51,7 +55,7 @@ set ANTHROPIC_API_KEY=sk-ant-...          # Windows (PowerShell: $env:ANTHROPIC_
 streamlit run app.py
 ```
 
-Python 3.11 or 3.12 (PaddlePaddle-style native deps prefer these).
+Python 3.11 or 3.12 (PyTorch and FAISS wheels are most reliable on these).
 First run downloads the embedding model (~90 MB, cached after).
 
 ## Tests
@@ -75,6 +79,11 @@ python scripts/build_demo_index.py
 ```
 
 For live embedding of arbitrary uploads, run locally with `requirements-full.txt`, or deploy to a host with more memory (the embedding layer is swappable).
+
+## Limitations and next steps
+
+- Retrieval quality is covered by unit tests but not yet measured on a labeled question set. A small benchmark (recall@k and answer faithfulness) is the next step.
+- The hosted demo cannot embed new uploads because of free-tier memory; run locally for that.
 
 ## Project structure
 
